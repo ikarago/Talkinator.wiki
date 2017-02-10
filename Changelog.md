@@ -2,7 +2,7 @@ Below is the changelog for the release version of Talkinator that is available i
 
 ***
 
-**v1.3.12.0 (10-02-2016):**
+**v1.3.12.0 (10-02-2017):**
 - NEW: Added some new random quotes.
 - IMPROVED: Made some improvements to the UI for devices set to a high-contrast theme.
 - IMPROVED: Fixed a problem where the default voice wasn't checked correctly. 
